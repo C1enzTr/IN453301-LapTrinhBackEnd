@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+**/logs/
+**/TestResults/
+**/coverage/
+.env
+.env.*
+!.env.example
+.vs/
+.idea/
+*.user
+appsettings.Local.json
